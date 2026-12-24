@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Quest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>🐎 COIN QUEST</h1>
+            <div class="stats">
+                <span>❤️ HP: <b id="hp">200</b></span>
+                <span>🪙 Coins: <b id="coins">0</b></span>
+                <span>⭐ Level: <b id="level">1</b></span>
+            </div>
+            <div id="weaponStatus">
+    Weapon: None | Uses: 0
+</div>
+        </header>
+         
+<button id="shopToggle">🐾 ANIMAL SHOP</button>
+
+<div id="animalShop" style="display:none; background:#26364b; color:white; padding:15px; margin:12px 0; border-radius:12px;">
+    <h2>🐎 Animal Shop</h2>
+    <p>Your coins: <span id="shopCoins">0</span></p>
+
+    <button class="animal-buy" data-animal="pony">Pony - Free</button>
+    <button class="animal-buy" data-animal="horse">Horse - 500</button>
+    <button class="animal-buy" data-animal="wolf">Wolf - 1000</button>
+    <button class="animal-buy" data-animal="camel">Camel - 1500</button>
+    <button class="animal-buy" data-animal="elephant">Elephant - 2000</button>
+
+    <p id="shopMessage">Choose an animal!</p>
+    <button id="closeShop">Close Shop</button>
+</div>
+
+<div id="mainMenu">
+    <h1>🐎 COIN QUEST</h1>
+    <p>Choose Your Adventure!</p>
+
+    <button id="storyButton">⚔️ STORY MODE</button>
+    <button id="arenaButton">🏟️ BATTLE ARENA</button>
+    <button id="menuShopButton">🐎 ANIMAL SHOP</button>
+    <button id="settingsButton">⚙️ SETTINGS</button>
+
+    <div id="settingsPanel" style="display:none;">
+        <h3>Game Controls</h3>
+        <p>WASD / Arrow Keys - Move</p>
+        <p>SPACE - Shoot with Bow or Wand</p>
+        <p>E - Sword attack</p>
+        <button id="closeSettings">Close</button>
+    </div>
+
+    <p id="menuMessage"></p>
+</div>
+
+        <canvas id="gameCanvas" width="900" height="550"></canvas>
+
+        <div class="instructions">
+            Use W A S D or Arrow Keys to move.
+            Collect coins with your pony!
+        </div>
+
+        <div class="controls">
+            <button data-key="ArrowUp">⬆️</button>
+            <div>
+                <button data-key="ArrowLeft">⬅️</button>
+                <button data-key="ArrowDown">⬇️</button>
+                <button data-key="ArrowRight">➡️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

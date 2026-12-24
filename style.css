@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background: #101827;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.game-container {
+    max-width: 950px;
+    margin: auto;
+}
+
+h1 {
+    color: #ffd54a;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    background: #26364b;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 4px solid #d9a441;
+    border-radius: 12px;
+    background: #4d9a50;
+}
+
+.instructions {
+    margin: 14px;
+    color: #dce8f4;
+}
+
+.controls {
+    display: none;
+    margin-top: 15px;
+    gap: 8px;
+}
+
+.controls button {
+    background: #344c69;
+    color: white;
+    border: 0;
+    border-radius: 12px;
+    padding: 15px 20px;
+    font-size: 22px;
+    margin: 3px;
+    touch-action: none;
+}
+
+.controls button:active {
+    background: #e2a82e;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 8px;
+    }
+
+    .stats {
+        font-size: 13px;
+    }
+
+    .controls {
+        display: block;
+    }
+}
+
+#mainMenu {
+    background: linear-gradient(135deg, #102b24, #254d37);
+    border: 4px solid #d9a441;
+    border-radius: 18px;
+    padding: 30px 15px;
+    margin: 15px auto;
+    max-width: 900px;
+    text-align: center;
+}
+
+#mainMenu h1 {
+    color: #ffd54a;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+#mainMenu p {
+    margin: 12px;
+    color: white;
+}
+
+#mainMenu button {
+    display: block;
+    width: 85%;
+    max-width: 350px;
+    margin: 12px auto;
+    padding: 14px;
+    border: 2px solid #ffd54a;
+    border-radius: 12px;
+    background: #344c69;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#mainMenu button:hover {
+    background: #a87520;
+}
+
+#settingsPanel {
+    background: #26364b;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 400px;
+}
+
